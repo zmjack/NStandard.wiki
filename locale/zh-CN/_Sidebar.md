@@ -14,31 +14,33 @@
 
 ## 👨‍🎓️ 扩展
 
-* [**Come soon**] Array initialization
-* [**Come soon**] Chain loop
-* [**Come soon**] Compose / Pipeline
-* [**Come soon**] Date & Time
-* [**Come soon**] Flat elements
-* [**Come soon**] Index-Value Pairs
-* [**Come soon**] Reallocate array
-* [**Come soon**] Traverse by depth
-* [**Come soon**] Zip sequences
+* [Array initialization](https://github.com/zmjack/NStandard/wiki/Array-initialization)
+* [Array mapping](https://github.com/zmjack/NStandard/wiki/Array-mapping)
+* [Array reallocation](https://github.com/zmjack/NStandard/wiki/Array-reallocation)
+* [Chain loop](https://github.com/zmjack/NStandard/wiki/Chain-loop)
+* [Compose / Pipeline](https://github.com/zmjack/NStandard/wiki/Compose-Pipeline)
+* [Date & Time](https://github.com/zmjack/NStandard/wiki/Date-Time)
+* [Flat elements](https://github.com/zmjack/NStandard/wiki/Flat-elements)
+* [Index-Value Pairs](https://github.com/zmjack/NStandard/wiki/IndexValue-Pairs)
+* [Traverse by depth](https://github.com/zmjack/NStandard/wiki/Traverse-by-depth)
+* [Zip sequences](https://github.com/zmjack/NStandard/wiki/Zip-sequences)
 
 
-## 🧙 功能
+## 🧙 Features
 
 * [**Come soon**] Counter
-* [**Come soon**] DP container
-* [**Come soon**] Evaluator
-* [**Come soon**] Fixed size queue
-* [**Come soon**] Scope
-* [**Come soon**] Sequence input stream
-* [**Come soon**] Sliding
-* [**Come soon**] State
-* [**Come soon**] Value with unit
-* [**Come soon**] Variant string
+* [DP container](https://github.com/zmjack/NStandard/wiki/DP-Container)
+* [Evaluator](https://github.com/zmjack/NStandard/wiki/Evaluator)
+* [Fixed size queue](https://github.com/zmjack/NStandard/wiki/Fixed-size-queue)
+* [Scope](https://github.com/zmjack/NStandard/wiki/Scope)
+* [Sequence input stream](https://github.com/zmjack/NStandard/wiki/Sequence-input-stream)
+* [Sliding](https://github.com/zmjack/NStandard/wiki/Value-with-unit)
+* [State](https://github.com/zmjack/NStandard/wiki/Value-with-unit)
+* [Value with unit](https://github.com/zmjack/NStandard/wiki/Value-with-unit)
+* [Variant string](https://github.com/zmjack/NStandard/wiki/Variant-string)
 
 
-## 👷 开发人员
+## 👷 Developers
 
-* **[⚖️ 许可证](https://github.com/zmjack/NStandard/wiki/~License-zh-CN)**
+* **[⚖️ License](https://github.com/zmjack/NStandard/wiki/License)**
+
