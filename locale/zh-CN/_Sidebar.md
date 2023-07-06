@@ -1,15 +1,15 @@
-| [English](https://github.com/zmjack/NStandard/wiki/Home) | [中文](https://github.com/zmjack/NStandard/wiki/Home-zh-CN) |      |      |
-| -------------------------------------------------------- | ----------------------------------------------------------- | ---- | ---- |
-|                                                          |                                                             |      |      |
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/zmjack/NStandard/wiki/Home) | [![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/zmjack/NStandard/wiki/Home-zh-CN) |      |      |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | ---- | ---- |
+|   [English](https://github.com/zmjack/NStandard/wiki/Home)   | [中文](https://github.com/zmjack/NStandard/wiki/Home-zh-CN)  |      |      |
 
 ***
 
 ## 👨‍🏫 基本
 
 * **[🏡 主页](https://github.com/zmjack/NStandard/wiki/Home-zh-CN)**
-* **[💬 常见问题](https://github.com/zmjack/NStandard/wiki/~FAQ-zh-CN)**
-* **[📝 更新日志](https://github.com/zmjack/NStandard/wiki/~Update-log-zh-CN)**
-* **[🌳 兼容性](https://github.com/zmjack/NStandard/wiki/~Compatibility-zh-CN)**
+* **[💬 常见问题](https://github.com/zmjack/NStandard/wiki/.FAQ-zh-CN)**
+* **[📝 更新日志](https://github.com/zmjack/NStandard/wiki/.Update-log-zh-CN)**
+* **[🌳 兼容性](https://github.com/zmjack/NStandard/wiki/.Compatibility-zh-CN)**
 
 
 ## 👨‍🎓️ 扩展
